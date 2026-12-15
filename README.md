@@ -75,3 +75,4 @@ Yes, both as separate plugin instances and through the built-in layer slots, wit
 Pianoteq is a registered trademark of Modartt SAS. The U4 Upright instrument model and all associated preset, impulse, and cabinet data are the property of Modartt. Windows is a trademark of Microsoft Corporation. This page is an independent release summary and is not published by or affiliated with Modartt.
 
 <!-- m:1a6f537c60 -->
+
